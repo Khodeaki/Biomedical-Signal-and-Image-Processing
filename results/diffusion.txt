@@ -1,0 +1,16 @@
+
+--- Results for Brain (MRI_1) ---
+Filter Type     | SNR (dB)   | PSNR (dB) 
+----------------------------------------
+Mean            | 22.78      | 33.10     
+Gaussian        | 21.53      | 31.86     
+Bilateral       | 19.31      | 29.63     
+Anisotropic     | 21.81      | 32.14     
+
+--- Results for Spine MRI ---
+Filter Type     | SNR (dB)   | PSNR (dB) 
+----------------------------------------
+Mean            | 24.23      | 35.63     
+Gaussian        | 23.49      | 34.88     
+Bilateral       | 19.26      | 30.66     
+Anisotropic     | 20.43      | 31.83     

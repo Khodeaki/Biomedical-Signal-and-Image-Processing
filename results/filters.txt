@@ -1,0 +1,17 @@
+Generating artificial noise for Brain MRI...
+
+--- Results Table for Brain MRI ---
+Method               | SNR (dB)   | PSNR (dB) 
+---------------------------------------------
+Initial Noisy        | 3.86       | 14.18     
+Mean Filter          | 11.83      | 22.15     
+Gaussian Filter      | 11.59      | 21.91     
+Median Filter        | 22.83      | 33.15     
+
+--- Results Table for Spine MRI ---
+Method               | SNR (dB)   | PSNR (dB) 
+---------------------------------------------
+Initial Noisy        | -1.67      | 9.73      
+Mean Filter          | 5.13       | 16.53     
+Gaussian Filter      | 4.90       | 16.30     
+Median Filter        | 14.31      | 25.71     
